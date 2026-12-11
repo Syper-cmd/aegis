@@ -3,6 +3,9 @@
 ## What is it?
 This program is a CLI utility for encrypting and hiding information within Windows PE files.
 
+## Video demonstration
+This is a short video demonstration of how to use this program. YouTube link: https://youtu.be/5QQJNhDTyfE?si=4J6zu3wpzLHrsk1x
+
 ## How to use?
 This program has three main "branches" of commands:
 
